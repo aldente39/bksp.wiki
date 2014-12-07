@@ -20,3 +20,9 @@ Krylov subspace methods
 `BiCGSTAB法 <https://bitbucket.org/aldente39/bksp/wiki/The%20BiCGSTAB%20method>`_
 
 `BiCGSTAB(l)法 <https://bitbucket.org/aldente39/bksp/wiki/The%20BiCGSTAB(l)%20method>`_
+
+`Block BiCGSTAB法 <https://bitbucket.org/aldente39/bksp/wiki/The%20Block%20BiCGSTAB%20method>`_
+
+`Block BiCGSTAB(l)法 <https://bitbucket.org/aldente39/bksp/wiki/The%20Block%20BiCGSTAB(l)%20method>'_
+
+`Shifted BiCG法 <https://bitbucket.org/aldente39/bksp/wiki/The%20Shifted%BiCG%20method>'_
