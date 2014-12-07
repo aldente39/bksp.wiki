@@ -3,7 +3,7 @@ Syntax
 
 .. sourcecode:: c
 
-    int dblbicgstab(dspmat *A, dspmat *B, double tol, int max_iter, dspmat *X);
+    int dblbicgstab(dspmat *A, dmat *B, double tol, int max_iter, dmat *X);
 
 Description
 =====
@@ -17,19 +17,19 @@ Input Parameters
 
 * dspmat *A
  係数行列
-* dspmat *B
+* dmat *B
  右辺複数ベクトルの行列
 * double tol
  これを下回ったときに解法が収束したと見なす残差ノルム
 * int max_iter
  最大反復回数
-* dspmat *X
+* dmat *X
  初期近似解の行列
 
 Output Parameters
 =====
 
-* dspmat *X
+* dmat *X
  最終的な近似解の行列．初期近似解の配列に格納されます．
 
 Return Value
