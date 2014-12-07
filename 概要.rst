@@ -12,4 +12,11 @@ Krylov subspace methods
 =====
 
 `CG法 <https://bitbucket.org/aldente39/bksp/wiki/The%20CG%20method>`_
+
 `CR法 <https://bitbucket.org/aldente39/bksp/wiki/The%20CR%20method>`_
+
+`BiCG法 <https://bitbucket.org/aldente39/bksp/wiki/The%20BiCG%20method>`_
+
+`BiCGSTAB法 <https://bitbucket.org/aldente39/bksp/wiki/The%20BiCGSTAB%20method>`_
+
+`BiCGSTAB(l)法 <https://bitbucket.org/aldente39/bksp/wiki/The%20BiCGSTAB(l)%20method>`_
