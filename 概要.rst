@@ -1,4 +1,3 @@
-
 About
 =====
 現状，疎行列の読み込みはmatrix market形式のみ．
@@ -11,3 +10,6 @@ About
 
 Krylov subspace methods
 =====
+
+`CG法 <https://bitbucket.org/aldente39/bksp/wiki/The%20CG%20method>`_
+`CR法 <https://bitbucket.org/aldente39/bksp/wiki/The%20CR%20method>`_
