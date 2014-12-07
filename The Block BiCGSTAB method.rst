@@ -3,7 +3,7 @@ Syntax
 
 .. sourcecode:: c
 
-    int dblbicgstab(dspmat *A, double *B, double tol, int max_iter, double *X);
+    int dblbicgstab(dspmat *A, dspmat *B, double tol, int max_iter, dspmat *X);
 
 Description
 =====
@@ -29,7 +29,7 @@ Input Parameters
 Output Parameters
 =====
 
-* double *X
+* dspmat *X
  最終的な近似解の行列．初期近似解の配列に格納されます．
 
 Return Value
