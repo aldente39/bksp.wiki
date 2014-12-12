@@ -44,4 +44,4 @@ Return Value
 
 References
 =====
-G．L．G．Sleijpen and D. R. Fokkema, BiCGSTAB(ℓ) for linear equations involving unsymmetric matrices with complex spectrum, Electron. Trans. Numer. Anal., 1 (1993), 11–32.
+`G. L. G. Sleijpen and D. R. Fokkema, BiCGSTAB(ℓ) for linear equations involving unsymmetric matrices with complex spectrum, Electron. Trans. Numer. Anal., 1 (1993), 11–32. <http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.42.9166>`_
