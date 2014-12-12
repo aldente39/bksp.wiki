@@ -44,3 +44,4 @@ Return Value
 
 References
 =====
+`S. Saito, H. Tadano and A. Imakura, Development of the Block BiCGSTAB(l) method for solving linear systems with multiple right hand sides, JSIAM Letters, 6 (2014), 65--68. <https://www.jstage.jst.go.jp/article/jsiaml/6/0/6_65/_article>`_
