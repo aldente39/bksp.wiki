@@ -22,7 +22,7 @@ Input Parameters
 * double *b
  右辺ベクトルの配列
 * int l
- パラメータ．
+ パラメータ．lの値を大きくすると収束性が向上することが多いですが，計算量は増大していきます．
 * double *sigma
  シフト量を格納する配列
 * int sigma_size
