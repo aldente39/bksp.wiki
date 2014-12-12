@@ -44,3 +44,4 @@ Return Value
 
 References
 =====
+G．L．G．Sleijpen and D. R. Fokkema, BiCGSTAB(ℓ) for linear equations involving unsymmetric matrices with complex spectrum, Electron. Trans. Numer. Anal., 1 (1993), 11–32.
