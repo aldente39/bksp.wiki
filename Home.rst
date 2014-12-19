@@ -28,6 +28,8 @@ Krylov subspace methods
 
 `BiCGSTAB(l)法 <https://bitbucket.org/aldente39/bksp/wiki/The%20BiCGSTAB(l)%20method>`_
 
+`Block CG法 <The%20Block%20CG%20method>`_
+
 `Block BiCGSTAB法 <https://bitbucket.org/aldente39/bksp/wiki/The%20Block%20BiCGSTAB%20method>`_
 
 `Block BiCGSTAB(l)法 <https://bitbucket.org/aldente39/bksp/wiki/The%20Block%20BiCGSTAB(l)%20method>`_
