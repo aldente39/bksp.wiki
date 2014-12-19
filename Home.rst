@@ -28,6 +28,9 @@ Example
 =====
 
 疎行列の読み込み，初期近似解，右辺の作成の後，Block CG法を用いて問題を解きます．
+この例では，疎行列は
+`bfwb398.mtx <http://www.cise.ufl.edu/research/sparse/matrices/Bai/bfwb398.html>`_
+を使用しています．
 
 .. sourcecode:: c
 
