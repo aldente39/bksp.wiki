@@ -1,4 +1,4 @@
-.. _dmat_create :
+.. _dmat_create:
 
 dmat_create
 =====
@@ -24,6 +24,8 @@ Input Parameters
 * int n
  生成する行列の列数．
 
+
+.. _dmat_get:
 
 dmat_get
 =====
@@ -52,6 +54,8 @@ Input Parameters
 * int n
  行列の列番号．
 
+
+.. _dmat_set:
 
 dmat_set
 =====
@@ -84,6 +88,8 @@ Input Parameters
  格納する値．
 
 
+.. _dspmat_colseize:
+
 dspmat_colsize
 =====
 
@@ -105,6 +111,8 @@ Input Parameters
 * dspmat *mat
  対象とする疎行列．
 
+
+.. _dspmat_rowsize:
 
 dspmat_rowsize
 =====
@@ -128,7 +136,7 @@ Input Parameters
  対象とする疎行列．
 
 
-.. _read_matrix_market :
+.. _read_matrix_market:
 
 read_matrix_market
 =====
