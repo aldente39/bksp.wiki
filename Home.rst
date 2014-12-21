@@ -100,12 +100,12 @@ Utility functions
 
 * `dmat_create <Utility%20functions#rst-header-dmat-create>`_
 
-* dmat_get
+* `dmat_get <Utility%20functions#rst-header-dmat-get>`_
 
-* dmat_set
+* `dmat_set <Utility%20functions#rst-header-dmat-set>`_
 
-* dspmat_colsize
+* `dspmat_colsize <Utility%20functions#rst-header-dspmat-colsize>`_
 
-* dspmat_rowsize
+* `dspmat_rowsize <Utility%20functions#rst-header-dspmat-rowsize>`_
 
 * `read_matrix_market <Utility%20functions#rst-header-read-matrix-market>`_
