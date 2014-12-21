@@ -98,7 +98,7 @@ Krylov Subspace methods
 Utility functions
 =====
 
-* `dmat_create <Utility%20functions#dmat_create>`_
+* `dmat_create <Utility%20functions#rst-header-dmat-create>`_
 
 * dmat_get
 
@@ -108,4 +108,4 @@ Utility functions
 
 * dspmat_rowsize
 
-* `read_matrix_market <Utility%20functions#read_matrix_market>`_
+* `read_matrix_market <Utility%20functions#rst-header-read-matrix-market>`_
