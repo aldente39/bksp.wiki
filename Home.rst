@@ -8,7 +8,7 @@ About
 Aは疎行列を対象としています．
 
 現状，疎行列の読み込みはmatrix market形式のみとなっております．
-また，.mtxファイルを読み込んだ時点でCRS形式に変換します．
+また，.mtxファイルを読み込んだ時点でCSR形式に変換します．
 
 構造体dmatで表される密行列は列優先で値を格納します．
 各解法は，近似解が収束した場合は収束までの反復回数，それ以外は負の数を返します．
@@ -98,7 +98,7 @@ Krylov Subspace methods
 Utility functions
 =====
 
-* dmat_create
+* `dmat_create <Utility%20functions#dmat_create>`_
 
 * dmat_get
 
