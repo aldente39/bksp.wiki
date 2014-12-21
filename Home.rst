@@ -108,4 +108,4 @@ Utility functions
 
 * dspmat_rowsize
 
-* read_matrix_market
+* `read_matrix_market <Utility%20functions#read_matrix_market>`_
